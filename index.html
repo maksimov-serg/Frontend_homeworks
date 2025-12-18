@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <div class="toast-container" id="toastContainer"></div>
+
+    <form class="orderForm" id="orderForm">
+      <h2>Создать заказ</h2>
+
+      <label>
+        Товар
+        <input
+          name="product"
+          type="text"
+          placeholder="Название товара"
+          required
+        />
+      </label>
+
+      <label>
+        Кол-во
+        <input name="qty" type="number" min="1" value="1" required />
+      </label>
+
+      <button type="submit">Создать заказ</button>
+    </form>
+
+    <div class="orderActions hidden" id="orderActions">
+      <button type="button" data-status="paid">Заказ оплачен</button>
+      <button type="button" data-status="shipped">Заказ отправлен</button>
+      <button type="button" data-status="received">Заказ получен</button>
+    </div>
+  </body>
+  <script src="scripts/script.js"></script>
+</html>
