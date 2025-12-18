@@ -1,15 +1,18 @@
 const hamburgerBtn = document.getElementById("hamburgerBtn");
-const menu = document.getElementById("menu") || document.querySelector(".menu");
+const menu = document.getElementById("menu");
 const menuClose = document.getElementById("menuClose");
+const overlay = document.getElementById("overlay");
 
-hamburgerBtn.addEventListener("click", () => {
+function openMenu() {
   menu.classList.add("is-open");
-});
+  overlay.classList.add("is-active");
+}
 
-menuClose.addEventListener("click", () => {
+function closeMenu() {
   menu.classList.remove("is-open");
-});
+  overlay.classList.remove("is-active");
+}
 
-document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape") menu.classList.remove("is-open");
-});
+hamburgerBtn.addEventListener("click", openMenu);
+menuClose.addEventListener("click", closeMenu);
+overlay.addEventListener("click", closeMenu);
