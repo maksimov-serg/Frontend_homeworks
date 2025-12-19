@@ -24,12 +24,11 @@
 
       <label>
         Кол-во
-        <input name="qty" type="number" min="1" value="1" required />
+        <input name="qty" type="number" min="1" step="1" value="1" required />
       </label>
 
       <button type="submit">Создать заказ</button>
     </form>
-
     <div class="orderActions hidden" id="orderActions">
       <button type="button" data-status="paid">Заказ оплачен</button>
       <button type="button" data-status="shipped">Заказ отправлен</button>
